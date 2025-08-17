@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_Door02_D",
+	"color":{
+		"r":0.02745098,
+		"g":0.01568628,
+		"b":0.003921569,
+		"a":1
+	},
+	"map":{
+		"file":"T_Door01_D.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

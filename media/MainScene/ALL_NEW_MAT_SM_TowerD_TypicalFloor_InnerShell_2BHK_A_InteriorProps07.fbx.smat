@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"ALL NEW MAT SM_TowerD_TypicalFloor_InnerShell_2BHK_A_InteriorProps07.fbx",
+	"color":{
+		"r":0.5,
+		"g":0.5,
+		"b":0.5,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerD_TypicalFloor_InnerShell_2BHK_A_InteriorProps07_LM.tga.png",
+		"wrapS":"clamp",
+		"wrapT":"clamp",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

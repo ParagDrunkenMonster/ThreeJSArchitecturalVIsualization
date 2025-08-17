@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_Master_Bedroom_Flooring",
+	"color":{
+		"r":0.2461586,
+		"g":0.2461586,
+		"b":0.2461586,
+		"a":1
+	},
+	"map":{
+		"file":"T_Master_Bedroom_Flooring.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"M_Fabric01 SM_TowerG_InnerShell_4BHK_B_Interiorprops01.fbx",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"T_Fabric01.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps01_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

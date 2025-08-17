@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"M_Leather_1 SM_TowerG_InnerShell_4BHK_B_InteriorProps04.fbx",
+	"color":{
+		"r":0.9044118,
+		"g":0.9044118,
+		"b":0.9044118,
+		"a":1
+	},
+	"map":{
+		"file":"T_Leather.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps04_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

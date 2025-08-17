@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"M_KitchenFloorMarble_D_WOLM SM_TowerG_Floor_3BHK02.fbx",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"T_FloorMarble.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	},
+	"lightMap":{
+		"file":"SM_TowerG_Floor_3BHK02LM_WithoutProps.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

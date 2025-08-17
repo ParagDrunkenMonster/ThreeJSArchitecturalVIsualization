@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Glass SM_TowerG_InnerShell_4BHK_B_InteriorProps07.fbx",
+	"color":{
+		"r":0.7189662,
+		"g":0.8014706,
+		"b":0.780554,
+		"a":0.4470588
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps07_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"M_WallNutDoor_WOLM SM_TowerG_InnerShell_3BHK03.fbx",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"T_WallNutDoor.TGA.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_3BHK03LM_WithoutProps.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

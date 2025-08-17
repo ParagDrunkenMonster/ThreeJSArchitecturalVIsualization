@@ -1,0 +1,10 @@
+{
+	"type":"Lambert",
+	"name":"vray M_LivingRoom_WallTexture",
+	"color":{
+		"r":0.5880001,
+		"g":0.5880001,
+		"b":0.5880001,
+		"a":1
+	}
+}

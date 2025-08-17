@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Window_Border SM_TowerD_TypicalFloor_InnerShell_2BHK_A_01.fbx",
+	"color":{
+		"r":0.1960784,
+		"g":0.1960784,
+		"b":0.1960784,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerD_TypicalFloor_InnerShell_2BHK_A_01_LM.tga.png",
+		"wrapS":"clamp",
+		"wrapT":"clamp",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

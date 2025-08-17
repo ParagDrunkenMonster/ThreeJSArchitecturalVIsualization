@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_WallNutDoor03",
+	"color":{
+		"r":0.01960784,
+		"g":0.01176471,
+		"b":0.01176471,
+		"a":1
+	},
+	"map":{
+		"file":"T_WallNutDoor.TGA.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

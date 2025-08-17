@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Chrome SM_TowerG_InnerShell_4BHK_A_04.fbx",
+	"color":{
+		"r":0.4980392,
+		"g":0.4980392,
+		"b":0.4980392,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_A_04_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

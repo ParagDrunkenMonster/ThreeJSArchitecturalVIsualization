@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Test Project</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+		<style>
+			body {
+				font-family: Monospace;
+				background-color: #fff;
+				color: #fff;
+				margin: 0px;
+				overflow: hidden;
+			}
+
+			.containerWindow {
+				position: absolute;
+				top: 5%;
+				left: 5%;
+				width: 90%;
+				height:90%;
+				background: #fff;
+				z-index: 100;
+			}
+			a {
+				color: #f00;
+			}
+
+		</style>
+	</head>
+
+	<body>
+		<!--div>
+			<button onclick="showApp()">Click me </button>
+		</div-->
+		<div id="containerWindow" class="containerWindow"></div>
+
+		<script src="dev_scripts/jszip/lzma-d.js"></script>
+		<script src="dev_scripts/jszip/jszip.js"></script>
+
+		<script src="dev_scripts/threejs/three.js"></script>
+		<script src="dev_scripts/threejs/SkyShader.js"></script>
+		<script src="dev_scripts/threejs/ShadowMapViewer.js"></script>
+		<script src="dev_scripts/threejs/UniformsUtils.js"></script>
+		<script src="dev_scripts/threejs/UnpackDepthRGBAShader.js"></script>
+
+		<script src="dev_scripts/cannon/cannon.js"></script>
+
+		<script src="dev_scripts/DebugMeshPool.js"></script>
+		<script src="dev_scripts/Settings.js"></script>
+		<script src="dev_scripts/Utils.js"></script>
+		<script src="dev_scripts/HttpFileLoader.js"></script>
+		<script src="dev_scripts/SZLoader.js"></script>
+		<script src="dev_scripts/ImageManager.js"></script>
+		<script src="dev_scripts/MaterialManager.js"></script>
+		<script src="dev_scripts/MeshManager.js"></script>
+		<script src="dev_scripts/BinaryLoader.js"></script>
+		<script src="dev_scripts/SceneNode.js"></script>
+		<script src="dev_scripts/CharacterController.js"></script>
+		<script src="dev_scripts/Scene.js"></script>
+		<script src="dev_scripts/Project.js"></script>
+		<script src="dev_scripts/EventHandler.js"></script>
+		<script src="dev_scripts/Light.js"></script>
+		<script src="dev_scripts/Sky.js"></script>
+		<script src="dev_scripts/Map.js"></script>
+		<script src="dev_scripts/Path.js"></script>
+		<script src="dev_scripts/PathFollower.js"></script>
+		<script src="dev_scripts/ViViZInputHandler.js"></script>
+		<script src="dev_scripts/CameraController.js"></script>
+		<script src="dev_scripts/DebugCameraController.js"></script>
+		<script src="dev_scripts/State.js"></script>
+		<script src="dev_scripts/StateMachine.js"></script>
+		<script src="dev_scripts/MainViewState.js"></script>
+		<script src="dev_scripts/BuildingViewState.js"></script>
+		<script src="dev_scripts/FloorViewState.js"></script>
+		<script src="dev_scripts/ApartmentViewState.js"></script>
+		<script src="dev_scripts/WalkthroughState.js"></script>
+		<script src="dev_scripts/FreeApartmentWalkState.js"></script>
+		<script src="dev_scripts/BalconyViewState.js"></script>
+		<script src="dev_scripts/ViViZCameraController.js"></script>
+		<script src="dev_scripts/ViViZUI.js"></script>
+		<script src="dev_scripts/ApplicationSceneData.js"></script>
+		<script src="dev_scripts/Application.js"></script>
+		<script>
+			//function showApp()
+			{
+				try {
+					var container = document.getElementById('containerWindow');
+
+					var newApp = new SmartVizX.Application(container);
+					newApp.initialize();
+				}
+				catch(err) {
+				    console.error(err);
+				}
+			}
+		</script>
+	</body>
+</html>

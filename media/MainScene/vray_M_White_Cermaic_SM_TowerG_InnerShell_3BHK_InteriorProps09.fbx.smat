@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"vray M_White_Cermaic SM_TowerG_InnerShell_3BHK_InteriorProps09.fbx",
+	"color":{
+		"r":0.5921569,
+		"g":0.5921569,
+		"b":0.5921569,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_3BHK_InteriorProps09_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

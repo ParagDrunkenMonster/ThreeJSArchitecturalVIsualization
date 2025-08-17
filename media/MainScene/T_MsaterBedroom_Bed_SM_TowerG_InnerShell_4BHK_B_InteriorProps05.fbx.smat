@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"T_MsaterBedroom_Bed SM_TowerG_InnerShell_4BHK_B_InteriorProps05.fbx",
+	"color":{
+		"r":0.8529412,
+		"g":0.8278546,
+		"b":0.8278546,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps05_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

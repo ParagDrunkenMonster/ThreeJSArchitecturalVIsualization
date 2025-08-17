@@ -1,0 +1,14 @@
+{
+	"type":"Lambert",
+	"name":"M_Glass04",
+	"color":{
+		"r":0.2705882,
+		"g":0.3686275,
+		"b":0.5019608,
+		"a":0.1568626
+	},
+	"transparent":true,
+	"zWrite":false,
+	"srcBlend":"One",
+	"destBlend":"OneMinusSrcAlpha"
+}

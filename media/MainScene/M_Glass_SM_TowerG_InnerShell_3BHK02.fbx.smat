@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Glass SM_TowerG_InnerShell_3BHK02.fbx",
+	"color":{
+		"r":0.4784314,
+		"g":0.8156864,
+		"b":0.8980393,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_3BHK02_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

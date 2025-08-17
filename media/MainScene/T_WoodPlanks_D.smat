@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_WoodPlanks_D",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"T_WoodPlanks_D.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Wall_Paint SM_TowerG_InnerShell_4BHK_A_04.fbx",
+	"color":{
+		"r":0.9490197,
+		"g":0.8705883,
+		"b":0.8274511,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_A_04_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

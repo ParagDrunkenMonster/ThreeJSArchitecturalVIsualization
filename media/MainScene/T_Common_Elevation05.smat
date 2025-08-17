@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_Common_Elevation05",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"T_Common_Elevation.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

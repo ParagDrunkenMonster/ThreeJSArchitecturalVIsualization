@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_BathroomTile01",
+	"color":{
+		"r":0.588,
+		"g":0.588,
+		"b":0.588,
+		"a":1
+	},
+	"map":{
+		"file":"T_BathroomTile01.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"M_Bed_Runner_N SM_TowerG_InnerShell_4BHK_B_InteriorProps05.fbx",
+	"color":{
+		"r":0.2947664,
+		"g":0.612,
+		"b":0.6911765,
+		"a":1
+	},
+	"map":{
+		"file":"T_Bed_Runner_N.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps05_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

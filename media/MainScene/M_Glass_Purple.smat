@@ -1,0 +1,14 @@
+{
+	"type":"Lambert",
+	"name":"M_Glass_Purple",
+	"color":{
+		"r":0.4392157,
+		"g":0.4392157,
+		"b":1,
+		"a":0.37
+	},
+	"transparent":true,
+	"zWrite":false,
+	"srcBlend":"One",
+	"destBlend":"OneMinusSrcAlpha"
+}

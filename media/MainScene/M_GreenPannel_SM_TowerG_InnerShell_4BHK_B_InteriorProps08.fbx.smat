@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_GreenPannel SM_TowerG_InnerShell_4BHK_B_InteriorProps08.fbx",
+	"color":{
+		"r":0.3426343,
+		"g":0.4191176,
+		"b":0.2896842,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps08_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

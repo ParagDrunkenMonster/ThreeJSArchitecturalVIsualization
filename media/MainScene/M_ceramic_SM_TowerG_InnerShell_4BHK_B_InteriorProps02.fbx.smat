@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_ceramic SM_TowerG_InnerShell_4BHK_B_InteriorProps02.fbx",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps02_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

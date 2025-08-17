@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Grey SM_TowerG_InnerShell_3BHK_InteriorProps02.fbx",
+	"color":{
+		"r":0.3490196,
+		"g":0.3490196,
+		"b":0.3490196,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_3BHK_InteriorProps02_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

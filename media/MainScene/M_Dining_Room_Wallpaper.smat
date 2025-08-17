@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"M_Dining_Room_Wallpaper",
+	"color":{
+		"r":0.588,
+		"g":0.588,
+		"b":0.588,
+		"a":1
+	},
+	"map":{
+		"file":"M_Dining_Room_Wallpaper.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

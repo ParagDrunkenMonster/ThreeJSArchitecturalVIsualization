@@ -1,0 +1,19 @@
+{
+	"type":"Lambert",
+	"name":"T_WallNutDark01",
+	"color":{
+		"r":0.5882353,
+		"g":0.5882353,
+		"b":0.5882353,
+		"a":1
+	},
+	"map":{
+		"file":"T_WallNutDark.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_TV_Frame SM_TowerD_TypicalFloor_InnerShell_2BHK_A_InteriorProps04.fbx",
+	"color":{
+		"r":0,
+		"g":0,
+		"b":0,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerD_TypicalFloor_InnerShell_2BHK_A_InteriorProps04_LM.tga.png",
+		"wrapS":"clamp",
+		"wrapT":"clamp",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

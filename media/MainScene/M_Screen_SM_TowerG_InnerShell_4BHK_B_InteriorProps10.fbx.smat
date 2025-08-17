@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Screen SM_TowerG_InnerShell_4BHK_B_InteriorProps10.fbx",
+	"color":{
+		"r":0.1985294,
+		"g":0.1985294,
+		"b":0.1985294,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps10_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

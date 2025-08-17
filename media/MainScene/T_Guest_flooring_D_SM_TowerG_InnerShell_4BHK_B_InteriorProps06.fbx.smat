@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"T_Guest_flooring_D SM_TowerG_InnerShell_4BHK_B_InteriorProps06.fbx",
+	"color":{
+		"r":0.4338235,
+		"g":0.3968649,
+		"b":0.3572664,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps06_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

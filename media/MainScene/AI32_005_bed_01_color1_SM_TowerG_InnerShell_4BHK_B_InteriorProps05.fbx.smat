@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"AI32_005_bed_01_color1 SM_TowerG_InnerShell_4BHK_B_InteriorProps05.fbx",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"AI32_005_bed_01_color.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":3,
+		"repeatT":3,
+		"offsetS":-1,
+		"offsetT":-1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_4BHK_B_InteriorProps05_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_ElevationGrill_WOLM SM_TowerG_InnerShell_3BHK04.fbx",
+	"color":{
+		"r":0.9607844,
+		"g":0.9607844,
+		"b":0.9607844,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_3BHK04LM_WithoutProps.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

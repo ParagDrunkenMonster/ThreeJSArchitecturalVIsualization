@@ -1,0 +1,28 @@
+{
+	"type":"LightMapped",
+	"name":"M_FloorMarble SM_TowerD_TypicalFloor_InnerShell_2BHK_A_Floor.fbx",
+	"color":{
+		"r":1,
+		"g":1,
+		"b":1,
+		"a":1
+	},
+	"map":{
+		"file":"T_FloorMarble.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	},
+	"lightMap":{
+		"file":"SM_TowerD_TypicalFloor_InnerShell_2BHK_A_Floor_LM.tga.png",
+		"wrapS":"clamp",
+		"wrapT":"clamp",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

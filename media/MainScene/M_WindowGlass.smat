@@ -1,0 +1,14 @@
+{
+	"type":"Lambert",
+	"name":"M_WindowGlass",
+	"color":{
+		"r":0.4745098,
+		"g":0.8431373,
+		"b":0.8745099,
+		"a":0.75
+	},
+	"transparent":true,
+	"zWrite":false,
+	"srcBlend":"One",
+	"destBlend":"OneMinusSrcAlpha"
+}

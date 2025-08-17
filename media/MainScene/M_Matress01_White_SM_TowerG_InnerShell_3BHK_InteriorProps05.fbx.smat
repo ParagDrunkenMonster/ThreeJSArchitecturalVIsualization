@@ -1,0 +1,19 @@
+{
+	"type":"LightMapped",
+	"name":"M_Matress01_White SM_TowerG_InnerShell_3BHK_InteriorProps05.fbx",
+	"color":{
+		"r":0.9264706,
+		"g":0.9264706,
+		"b":0.9264706,
+		"a":1
+	},
+	"lightMap":{
+		"file":"SM_TowerG_InnerShell_3BHK_InteriorProps05_LM.tga.png",
+		"wrapS":"repeat",
+		"wrapT":"repeat",
+		"repeatS":1,
+		"repeatT":1,
+		"offsetS":0,
+		"offsetT":0
+	}
+}

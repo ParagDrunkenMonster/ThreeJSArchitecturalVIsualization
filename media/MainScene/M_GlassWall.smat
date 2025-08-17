@@ -1,0 +1,14 @@
+{
+	"type":"Lambert",
+	"name":"M_GlassWall",
+	"color":{
+		"r":0,
+		"g":0.7098039,
+		"b":0.9411765,
+		"a":0.5
+	},
+	"transparent":true,
+	"zWrite":false,
+	"srcBlend":"One",
+	"destBlend":"OneMinusSrcAlpha"
+}
